@@ -1,9 +1,5 @@
 # Network-Connected-Device
 An ESP32-based IoT project that reads temperature and humidity using a DHT22 sensor and publishes data to HiveMQ through MQTT. It supports automatic reconnection and offline data buffering. Simulated using Wokwi.
-# Network Connected Device
-
-
-# Network Connected Device
 
 ## Project Description
 An ESP32 IoT project that reads temperature and humidity from a DHT22 sensor and publishes readings to HiveMQ using MQTT.
