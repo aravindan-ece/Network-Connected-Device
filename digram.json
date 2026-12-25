@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "author": "aravind yoga",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-s2-devkitm-1", "id": "esp", "top": -4.31, "left": 4.57, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": -38.1, "left": 138.6, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "esp:3V3", "dht1:VCC", "red", [ "v-4.31", "h-33.83", "v-48", "h134.4", "v9.6" ] ],
+    [ "esp:15", "dht1:SDA", "green", [ "h-24.23", "v62.89", "h182.4", "v-9.6" ] ],
+    [ "esp:GND.2", "dht1:GND", "black", [ "h38.4", "v76.8", "h48" ] ]
+  ],
+  "dependencies": {}
+}
