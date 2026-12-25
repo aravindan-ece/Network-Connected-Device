@@ -1,0 +1,2 @@
+PubSubClient
+dhtESP32-rmt
