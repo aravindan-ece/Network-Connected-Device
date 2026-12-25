@@ -2,36 +2,43 @@
 An ESP32-based IoT project that reads temperature and humidity using a DHT22 sensor and publishes data to HiveMQ through MQTT. It supports automatic reconnection and offline data buffering. Simulated using Wokwi.
 # Network Connected Device
 
-## Project Overview
-An ESP32-based IoT project that publishes temperature and humidity readings to HiveMQ using MQTT.
+
+# Network Connected Device
+
+## Project Description
+An ESP32 IoT project that reads temperature and humidity from a DHT22 sensor and publishes readings to HiveMQ using MQTT.
 
 ## Features
-- DHT22 sensor monitoring
 - WiFi and MQTT communication
 - Automatic reconnection
 - Offline buffering of 20 readings
 - Simulated network failure
+- Buffered data transmission after reconnection
 
-## Tools Used
+## Technologies Used
 - ESP32
 - DHT22
 - Wokwi
 - HiveMQ
 - Arduino C++
 
+## MQTT Configuration
+- Broker: broker.hivemq.com
+- Port: 1883
+- Topic: upstartintern/networkdevice/temp
+
 ## How to Run
 1. Open the project in Wokwi.
-2. Install the libraries listed in libraries.txt.
+2. Install the required libraries.
 3. Start the simulation.
-4. Connect to HiveMQ Web Client.
-5. Subscribe to the topic:
-   upstartintern/networkdevice/temp
+4. Open HiveMQ Web Client.
+5. Subscribe to the MQTT topic.
 
-## Offline Testing
-The network disconnects at 30 seconds and reconnects after 60 seconds. Sensor readings are buffered during the outage and sent after reconnection.
+## Testing
+The simulated network outage occurs between 30 and 60 seconds. During this period, readings are stored in memory and sent after reconnection.
 
-## Expected Output
-Temperature and humidity readings appear in HiveMQ.
+## Evidence
+Screenshots of MQTT data reception and offline buffering are included in this repository.
 
 ## Author
 Aravindan Y
